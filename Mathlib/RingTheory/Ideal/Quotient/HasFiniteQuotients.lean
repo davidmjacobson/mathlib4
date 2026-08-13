@@ -10,6 +10,7 @@ public import Mathlib.Order.Northcott
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.IntegralDomain
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.Data.SetLike.Fintype
 
 /-! # Rings with finite quotients
 
